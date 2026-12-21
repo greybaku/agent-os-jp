@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 750" width="900" height="750" font-family="'Yu Gothic UI','Meiryo','Hiragino Sans','Noto Sans JP',sans-serif">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+  <style>
+    .name { font-size:20px; font-weight:bold; fill:#222; }
+    .t { font-size:17px; fill:#333; }
+    .y { font-size:17px; font-weight:bold; fill:#A33A2A; }
+    .n { font-size:17px; font-weight:bold; fill:#1E7A3E; }
+    .ar { stroke:#444; stroke-width:3; fill:none; marker-end:url(#a); }
+  </style>
+</defs>
+<rect width="900" height="750" fill="#fff"/>
+
+<rect x="80" y="24" width="440" height="84" rx="42" fill="#E3EEFF" stroke="#3B6FD8" stroke-width="3"/>
+<text x="300" y="60" text-anchor="middle" class="name">AI が何かをしようとする</text>
+<text x="300" y="90" text-anchor="middle" class="t">ファイルを読む・書く・コマンドを実行する</text>
+<path d="M300,108 L300,144" class="ar"/>
+
+<rect x="80" y="148" width="440" height="84" rx="12" fill="#F2F2F2" stroke="#777" stroke-width="3"/>
+<text x="300" y="184" text-anchor="middle" class="name">フックが、直前に毎回確かめる</text>
+<text x="300" y="214" text-anchor="middle" class="t">AI がルールを忘れていても動く</text>
+<path d="M300,232 L300,268" class="ar"/>
+
+<path d="M300,272 L510,338 L300,404 L90,338 z" fill="#fff" stroke="#444" stroke-width="3"/>
+<text x="300" y="334" text-anchor="middle" class="name">鍵を読む・書く？</text>
+<text x="300" y="360" text-anchor="middle" class="t">API キー・パスワードなど</text>
+<path d="M510,338 L576,338" class="ar"/>
+<text x="522" y="324" class="y">はい</text>
+<rect x="580" y="294" width="280" height="88" rx="12" fill="#FDECEA" stroke="#C0392B" stroke-width="3"/>
+<text x="720" y="331" text-anchor="middle" class="name">止める</text>
+<text x="720" y="361" text-anchor="middle" class="t">漏れたら取り消せないため</text>
+<path d="M300,404 L300,444" class="ar"/>
+<text x="316" y="430" class="n">いいえ</text>
+
+<path d="M300,448 L510,514 L300,580 L90,514 z" fill="#fff" stroke="#444" stroke-width="3"/>
+<text x="300" y="510" text-anchor="middle" class="name">ルールを変える・</text>
+<text x="300" y="537" text-anchor="middle" class="name">外へ送る？</text>
+<path d="M510,514 L576,514" class="ar"/>
+<text x="522" y="500" class="y">はい</text>
+<rect x="580" y="462" width="280" height="104" rx="12" fill="#FFF6CC" stroke="#B8960C" stroke-width="3"/>
+<text x="720" y="496" text-anchor="middle" class="name">あなたに確かめる</text>
+<text x="720" y="525" text-anchor="middle" class="t">Codex・Antigravity では</text>
+<text x="720" y="549" text-anchor="middle" class="t">確かめずに止める</text>
+<path d="M300,580 L300,620" class="ar"/>
+<text x="316" y="606" class="n">いいえ</text>
+
+<rect x="80" y="624" width="440" height="84" rx="42" fill="#E9F7EE" stroke="#2E8B57" stroke-width="3"/>
+<text x="300" y="660" text-anchor="middle" class="name">そのまま進む</text>
+<text x="300" y="690" text-anchor="middle" class="t">ふつうの作業は、止めずに通す</text>
+</svg>

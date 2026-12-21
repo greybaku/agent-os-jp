@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+*.log
+
+# 鍵・証明書・ログイン情報 (共通ルール「安全性と確認」。細目は core/手順/鍵と証明書.md)
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.ppk
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+keystore.properties
+auth.json
+credentials.json
+.netrc

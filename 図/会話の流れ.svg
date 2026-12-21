@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 800" width="900" height="800" font-family="'Yu Gothic UI','Meiryo','Hiragino Sans','Noto Sans JP',sans-serif">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker>
+  <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7650C8"/></marker>
+  <style>.z{font-size:23px;font-weight:bold;fill:#222}.t{font-size:18px;fill:#333}.lb{font-size:18px;font-weight:bold;fill:#333}.ar{stroke:#444;stroke-width:3;fill:none;marker-end:url(#a)}</style>
+</defs>
+<rect width="900" height="800" fill="#fff"/>
+<rect x="270" y="30" width="400" height="90" rx="42" fill="#FFF6CC" stroke="#B8960C" stroke-width="3"/>
+<text x="470" y="68" text-anchor="middle" class="z" >会話を開く</text>
+<text x="470" y="99" text-anchor="middle" class="t" >どの AI でもよい</text>
+<path d="M470,120 V168" class="ar"/><rect x="270" y="170" width="400" height="90" rx="14" fill="#E3EDFF" stroke="#3B6FD4" stroke-width="3"/>
+<text x="470" y="208" text-anchor="middle" class="z" >前の続きを読む</text>
+<text x="470" y="239" text-anchor="middle" class="t" >「引き継ぎ読んで」と言う</text>
+<path d="M470,260 V308" class="ar"/><rect x="270" y="310" width="400" height="90" rx="14" fill="#E3EDFF" stroke="#3B6FD4" stroke-width="3"/>
+<text x="470" y="348" text-anchor="middle" class="z" >作業する</text>
+<text x="470" y="379" text-anchor="middle" class="t" >頼んだことを、いつもどおり進める</text>
+<path d="M470,400 V448" class="ar"/><rect x="270" y="450" width="400" height="90" rx="14" fill="#E3EDFF" stroke="#3B6FD4" stroke-width="3"/>
+<text x="470" y="488" text-anchor="middle" class="z" >引き継ぎを書き残す</text>
+<text x="470" y="519" text-anchor="middle" class="t" >「引き継ぎ更新」と言う</text>
+<path d="M470,540 V588" class="ar"/><rect x="270" y="590" width="400" height="90" rx="42" fill="#FFF6CC" stroke="#B8960C" stroke-width="3"/>
+<text x="470" y="628" text-anchor="middle" class="z" >会話を終える</text>
+<text x="470" y="659" text-anchor="middle" class="t" >続きに必要なことは、ファイルに残っている</text>
+<rect x="20" y="310" width="190" height="90" rx="14" fill="#F0F0F0" stroke="#777" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="115" y="346" text-anchor="middle" class="lb" >フックが見張る</text>
+<text x="115" y="376" text-anchor="middle" class="t" style="font-size:17px">危ない操作は止める</text>
+<path d="M210,355 H268" stroke="#777" stroke-width="2.5" stroke-dasharray="7 5"/><path d="M670,635 H780 V75 H674" stroke="#7650C8" stroke-width="3.5" stroke-dasharray="9 6" fill="none" marker-end="url(#p)"/><text x="792" y="335" text-anchor="start" class="lb" style="fill:#6A3FC0">別の AI に</text>
+<text x="792" y="363" text-anchor="start" class="lb" style="fill:#6A3FC0">替えても</text>
+<text x="792" y="391" text-anchor="start" class="lb" style="fill:#6A3FC0">続きから</text>
+<rect x="270" y="734" width="30" height="20" rx="5" fill="#FFF6CC" stroke="#B8960C" stroke-width="2"/>
+<text x="310" y="751" text-anchor="start" class="t" >あなた</text>
+<rect x="390" y="734" width="30" height="20" rx="5" fill="#E3EDFF" stroke="#3B6FD4" stroke-width="2"/>
+<text x="430" y="751" text-anchor="start" class="t" >AI</text>
+<rect x="480" y="734" width="30" height="20" rx="5" fill="#F0F0F0" stroke="#777" stroke-width="2"/>
+<text x="520" y="751" text-anchor="start" class="t" >自動 (フック)</text>
+</svg>

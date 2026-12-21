@@ -1,0 +1,3 @@
+core/** -text
+*.bat text eol=crlf
+.githooks/* text eol=lf

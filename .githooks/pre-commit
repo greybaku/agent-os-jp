@@ -1,0 +1,4 @@
+#!/bin/sh
+# commit に入る中身に鍵・証明書・トークンの形があれば止める (値は出さない)。
+# このリポジトリでは git config core.hooksPath .githooks で効かせる。
+exec python -X utf8 "$(git rev-parse --show-toplevel)/core/hooks/secret_guard.py" --staged

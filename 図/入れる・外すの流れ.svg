@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1388" width="900" height="1388" font-family="'Yu Gothic UI','Meiryo','Hiragino Sans','Noto Sans JP',sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#444"/></marker></defs>
+<rect width="900" height="1388" fill="#fff"/>
+<rect x="240" y="130" width="320" height="56" rx="28" fill="#FFF6CC" stroke="#B8930B" stroke-width="2"/>
+<text x="400" y="165" text-anchor="middle" style="font-size:17px;font-weight:bold;fill:#222">インストールをダブルクリック</text>
+<path d="M400,186 L400,216" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="240" y="218" width="320" height="66" rx="10" fill="#EFEFEF" stroke="#777777" stroke-width="2"/>
+<text x="400" y="247" text-anchor="middle" style="font-size:17px;font-weight:bold;fill:#222">変更する内容の一覧を見せる</text>
+<text x="400" y="270" text-anchor="middle" style="font-size:13px;fill:#444">この時点ではまだ何も書かない</text>
+<path d="M400,284 L400,314" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<polygon points="400,316 525,364 400,412 275,364" fill="#FFFFFF" stroke="#444444" stroke-width="2"/>
+<text x="400" y="370" text-anchor="middle" style="font-size:16px;font-weight:bold;fill:#222">書いてよい？</text>
+<rect x="610" y="331" width="220" height="56" rx="28" fill="#E4F5E7" stroke="#2E8B47" stroke-width="2"/>
+<text x="720" y="366" text-anchor="middle" style="font-size:17px;font-weight:bold;fill:#222">何も変えずに終わる</text>
+<path d="M525,364 L608,364" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="535" y="354" text-anchor="start" style="font-size:14px;font-weight:bold;fill:#B03A2E">いいえ</text>
+<path d="M400,412 L400,442" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="410" y="430" text-anchor="start" style="font-size:14px;font-weight:bold;fill:#1E7B34">はい</text>
+<polygon points="400,444 525,492 400,540 275,492" fill="#FFFFFF" stroke="#444444" stroke-width="2"/>
+<text x="400" y="498" text-anchor="middle" style="font-size:16px;font-weight:bold;fill:#222">初めて？</text>
+<rect x="600" y="459" width="240" height="66" rx="10" fill="#EFEFEF" stroke="#777777" stroke-width="2"/>
+<text x="720" y="488" text-anchor="middle" style="font-size:17px;font-weight:bold;fill:#222">最初の控えはそのまま</text>
+<text x="720" y="511" text-anchor="middle" style="font-size:13px;fill:#444">アップデートしても最初の形を残す</text>
+<path d="M525,492 L598,492" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="535" y="482" text-anchor="start" style="font-size:14px;font-weight:bold;fill:#B03A2E">いいえ</text>
+<path d="M400,540 L400,570" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="410" y="558" text-anchor="start" style="font-size:14px;font-weight:bold;fill:#1E7B34">はい</text>
+<rect x="240" y="572" width="320" height="66" rx="10" fill="#EFEFEF" stroke="#777777" stroke-width="2"/>
+<text x="400" y="601" text-anchor="middle" style="font-size:17px;font-weight:bold;fill:#222">インストール前の形を控える</text>
+<text x="400" y="624" text-anchor="middle" style="font-size:13px;fill:#444">無かった物も「無かった」と控える</text>
+<path d="M720,525 L720,654 L402,654" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M400,638 L400,668" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<polygon points="400,670 525,718 400,766 275,718" fill="#FFFFFF" stroke="#444444" stroke-width="2"/>
+<text x="400" y="724" text-anchor="middle" style="font-size:16px;font-weight:bold;fill:#222">前からの設定がある？</text>
+<rect x="595" y="672" width="250" height="92" rx="10" fill="#EFEFEF" stroke="#777777" stroke-width="2"/>
+<text x="720" y="700" text-anchor="middle" style="font-size:17px;font-weight:bold;fill:#222">こう扱う (外すと戻る)</text>
+<text x="720" y="724" text-anchor="middle" style="font-size:13px;fill:#444">全体のルールなど：控えて置き換える</text>
+<text x="720" y="746" text-anchor="middle" style="font-size:13px;fill:#444">Codex のフックなど：触らない</text>
+<path d="M525,718 L593,718" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="535" y="708" text-anchor="start" style="font-size:14px;font-weight:bold;fill:#1E7B34">はい</text>
+<path d="M720,764 L720,782 L402,782" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M400,766 L400,796" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="390" y="786" text-anchor="end" style="font-size:14px;font-weight:bold;fill:#B03A2E">いいえ</text>
+<rect x="240" y="798" width="320" height="56" rx="10" fill="#EFEFEF" stroke="#777777" stroke-width="2"/>
+<text x="400" y="833" text-anchor="middle" style="font-size:17px;font-weight:bold;fill:#222">ルール・フック・スキルを写す</text>
+<path d="M400,854 L400,884" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="270" y="886" width="260" height="56" rx="10" fill="#FFF6CC" stroke="#B8930B" stroke-width="2"/>
+<text x="400" y="921" text-anchor="middle" style="font-size:17px;font-weight:bold;fill:#222">ふだんどおり使う</text>
+<line x1="40" y1="962" x2="860" y2="962" stroke="#BBBBBB" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="40" y="986" text-anchor="start" style="font-size:15px;font-weight:bold;fill:#555">元に戻したくなったら</text>
+<path d="M400,954 L400,996" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="240" y="998" width="320" height="56" rx="28" fill="#FFF6CC" stroke="#B8930B" stroke-width="2"/>
+<text x="400" y="1033" text-anchor="middle" style="font-size:17px;font-weight:bold;fill:#222">アンインストールをダブルクリック</text>
+<path d="M400,1054 L400,1084" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="240" y="1086" width="320" height="66" rx="10" fill="#EFEFEF" stroke="#777777" stroke-width="2"/>
+<text x="400" y="1115" text-anchor="middle" style="font-size:17px;font-weight:bold;fill:#222">いまの形も控える</text>
+<text x="400" y="1138" text-anchor="middle" style="font-size:13px;fill:#444">アンインストールも取り消せる</text>
+<path d="M400,1152 L400,1182" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="240" y="1184" width="320" height="66" rx="10" fill="#EFEFEF" stroke="#777777" stroke-width="2"/>
+<text x="400" y="1213" text-anchor="middle" style="font-size:17px;font-weight:bold;fill:#222">控えのとおりに戻す</text>
+<text x="400" y="1236" text-anchor="middle" style="font-size:13px;fill:#444">写した物は消し、後から足した設定・教訓は残す</text>
+<path d="M400,1250 L400,1280" stroke="#444" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="210" y="1282" width="380" height="66" rx="33" fill="#E4F5E7" stroke="#2E8B47" stroke-width="2"/>
+<text x="400" y="1311" text-anchor="middle" style="font-size:17px;font-weight:bold;fill:#222">インストール前の形に戻る</text>
+<text x="400" y="1334" text-anchor="middle" style="font-size:13px;fill:#444">あなたが作った物・作業フォルダの中身はそのまま</text>
+<text x="40" y="46" text-anchor="start" style="font-size:26px;font-weight:bold;fill:#222">インストール・アンインストールの流れ (あなたの物を壊さない)</text>
+<text x="40" y="74" text-anchor="start" style="font-size:14px;fill:#333">上から下へ。インストール前に控えを取るので、アンインストールすれば前の形に戻る。</text>
+<rect x="40" y="88" width="22" height="16" rx="4" fill="#FFF6CC" stroke="#B8930B" stroke-width="2"/>
+<text x="70" y="102" text-anchor="start" style="font-size:14px;fill:#333">あなた</text>
+<rect x="142" y="88" width="22" height="16" rx="4" fill="#EFEFEF" stroke="#777777" stroke-width="2"/>
+<text x="172" y="102" text-anchor="start" style="font-size:14px;fill:#333">自動 (インストーラー)</text>
+<rect x="384" y="88" width="22" height="16" rx="4" fill="#E4F5E7" stroke="#2E8B47" stroke-width="2"/>
+<text x="414" y="102" text-anchor="start" style="font-size:14px;fill:#333">終わり</text>
+</svg>

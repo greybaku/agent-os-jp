@@ -1,0 +1,1 @@
+全体の元を置く場所: ルール `rules\global.md` (誰にでも) と `rules\personal.md` (この人だけ。配る形に入れない)・フック `hooks\hooks.json` とスクリプト・スキル `skills\`・手順書 `手順\` (`~\.claude\手順\` へ写す。コピーは直さない)。直すと Claude Code のフックが `engines\build.py` で各エンジンへ写す。作業フォルダの元は各フォルダに置き、記憶 (memory) は入れない。

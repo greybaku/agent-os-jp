@@ -14,6 +14,7 @@ You MUST communicate with the user strictly in **Japanese** at all times.
 
 ## ユーザーの環境
 - `\` を含む文（Windows のパス・`"\n"` など）をファイルに足す・書き換えるときや、`\` そのものを別の文字へ置き換えるときは、sed や Python のスクリプトを使わず、Edit のツールで 1 か所ずつ直してください（数が多ければ replace_all。`\r`・`\a`・`\U` などが別の文字に化けたり、`\` の数が変わったりするため）。
+- Edge (`msedge.exe`) のヘッドレスで画像を作るとき（`--screenshot`）は、毎回新しい `--user-data-dir` を付け、画像ができたかを見て、できるまで最大 3 回動かしてください。`--dump-dom` が空なら同じ方法を繰り返さず、`python -m http.server` を 127.0.0.1 で立てて http:// で開き、終わったら止めてください（終了コード 0 のまま何も作らないことがあるため）。
 
 ## 出力・説明の指針
 1. **問題解決のプロセスを提示:**
